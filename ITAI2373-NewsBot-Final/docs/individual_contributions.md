@@ -2,7 +2,7 @@
 
 Team name for this draft: NewsBotTeam  
 Designated submitter: Oman Malek  
-Portfolio URL: [Insert verified URL]
+Portfolio URL: [[Insert verified URL]](https://github.com/MattCj20/ITAI-2373-NLP-Portfolio-Final/edit/main/ITAI2373-NewsBot-Final/docs/individual_contributions.md)
 
 | Member | Proposed work and presentation assignment | Verified contribution and evidence |
 | --- | --- | --- |
