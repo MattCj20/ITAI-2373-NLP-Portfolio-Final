@@ -1,1 +1,0 @@
-No API key is required. Model weights are downloaded on the first run.
